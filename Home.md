@@ -1,4 +1,4 @@
 
-para mas información escribeme aqui 
+para mas información [escribeme aqui](contacto)
 
 
